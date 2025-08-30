@@ -1,0 +1,7 @@
+{
+  "name": "pdf-renderer",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
